@@ -53,9 +53,15 @@ These are **extremely effective** and pair perfectly with this production-system
 - **What it teaches**: Hardware math → inference engines → full project sequence (tokenizer → attention → KV cache → MoE → quantization → serving → RAG → agents → evaluation → safety) with the discipline of *build → plot → break → explain*.
 - **Why it helps here**: Directly reinforces the production inference, serving, measurement, and systems mindset of this repo. Especially strong on local/self-hosted realities, engine choice (vLLM vs SGLang vs others), and turning fundamentals into working, measurable systems.
 
+### 3. Optional Quick Intro – Hugging Face Transformers End to End Course
+- **Playlist**: [Hugging Face Transformers End to End Course](https://www.youtube.com/playlist?list=PLOj3JD_j8uXEsxFZGcRyjI_ZawoSvCfti) (Datafuse Analytics, ~7 short videos)
+- **What it covers**: High-level journey from RNN/LSTM to Transformers, Hugging Face ecosystem overview, pipelines, encoder vs decoder architectures (BERT / GPT / T5), and a light intro to making models production-ready.
+- **When to use it**: Optional warm-up if you or collaborators want a gentle, short introduction to the Hugging Face Transformers library and basic architecture choices. Not a substitute for the deeper resources above.
+
 **How to combine them**
 - Use Raschka for model-from-scratch depth.
 - Use Ahmad’s series for hardware + inference-engine intuition and the broader project sequence.
+- Use the short HF playlist only as optional introductory material.
 - Use **this repo** as the living production system you own end-to-end (serving → product → evaluation → scale → industry constraints), with a public journal that turns the learning into job-ready proof.
 
 ---
