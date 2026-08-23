@@ -1,2 +1,110 @@
-# production-ai-systems-from-scratch
-Learn-by-doing roadmap &amp; living journal: Build a full production AI system around an open-weights model using vLLM/SGLang. Deep model-family optimization, RAG, agents, evaluation, scaling, and industry challenges. Ideal for job-ready skills, collaboration, and project-based co-learning.
+# Production AI Systems From Scratch
+
+> **The single greatest project you should do if you are trying to become better at AI systems** is to take an open-weights model and build the entire production system around it — by yourself, watching tutorials only when needed.
+
+This repository is a **living learning journal + practical roadmap** for building a complete, production-grade AI system around one open-weights model family, with deep focus on:
+
+- **vLLM** and **SGLang** (precise, highly optimized usage for specific model families)
+- Model-family-specific customizations and optimizations
+- Real industry challenges (latency SLAs, cost, multi-tenancy, safety, reliability)
+- End-to-end skills that transfer directly to jobs, collaborations, and real projects
+
+**Who this is for**
+- Engineers / researchers coming from core ML who want production depth
+- People preparing for AI Engineer / MLOps / Inference / Agent roles
+- Anyone who wants structured project-based learning + co-learning + collaboration
+- Job seekers who need a high-signal portfolio project with measurable results
+
+---
+
+## Core Philosophy
+
+1. Pick **one model family** early and stay with it for months.
+2. Do almost everything yourself. Form hypotheses → experiment → measure → only then look for help.
+3. Optimize for *your* model, traffic pattern, and industry constraints.
+4. Keep a public, honest learning log so others (and future employers) can see the journey.
+
+Recommended model families for deep specialization:
+- Llama-3.1 / 3.2 / 4 style (dense + MoE)
+- Qwen2.5 / Qwen3
+- DeepSeek-V3 / R1 style
+- Mistral / Mixtral / Codestral
+- Gemma-2 / 3
+
+---
+
+## Repository Structure
+
+```
+.
+├── README.md                          # You are here
+├── ROADMAP.md                         # Detailed phase-by-phase learning path
+├── LEARNING_JOURNAL/                  # Living journal – update as you progress
+│   ├── 00-setup-and-baseline.md
+│   ├── 01-inference-engine.md
+│   ├── ...
+│   └── experiments/                   # Hypothesis → result logs
+├── docs/
+│   ├── architecture.md
+│   ├── evaluation.md
+│   ├── safety-and-reliability.md
+│   └── industry-challenges.md
+├── src/                               # Actual code (inference server, backend, frontend, RAG, agents...)
+├── evals/                             # Evaluation harnesses and datasets
+├── scripts/                           # Load testing, profiling, deployment helpers
+├── CONTRIBUTING.md                    # How to collaborate / co-learn
+└── LICENSE
+```
+
+---
+
+## Quick Start for Learners
+
+1. Fork this repo or clone it and make it your own.
+2. Read [ROADMAP.md](ROADMAP.md).
+3. Create your first entry in `LEARNING_JOURNAL/`.
+4. Pick your model family and start Phase 0.
+5. Update the journal after every meaningful experiment.
+6. Open issues / discussions for questions, hypotheses, or collaboration ideas.
+
+---
+
+## Why this project helps with jobs & collaboration
+
+- Demonstrates **end-to-end ownership** (inference → product → evaluation → scale).
+- Shows **deep systems thinking** (KV cache, batching, quantization, scheduling, multi-GPU).
+- Produces **measurable artifacts** (latency numbers, cost models, eval scores, load-test results).
+- Creates a public track record of problem-solving under real constraints.
+- Makes collaboration easy: others can follow the same roadmap, compare notes, or join specific phases.
+
+---
+
+## Current Status
+
+- [ ] Phase 0 – Setup & baseline
+- [ ] Phase 1 – Inference engine mastery (vLLM / SGLang)
+- [ ] Phase 2 – Production inference server + backend
+- [ ] Phase 3 – Chat product + RAG + tools/agents
+- [ ] Phase 4 – Evaluation, monitoring, safety
+- [ ] Phase 5 – Deploy, load-test, scale, automate
+- [ ] Continuous deep customization & industry adaptations
+
+*(Update this checklist as you progress.)*
+
+---
+
+## Contributing & Co-learning
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).  
+We welcome:
+- Shared experiment results
+- Improvements to the roadmap
+- Industry-specific case studies
+- Better evaluation methods
+- Collaboration on specific phases or model families
+
+---
+
+**License**: MIT (or choose your preferred license)
+
+Built with the spirit of the original insight: *the steepest learning curve comes from owning the full system.*
