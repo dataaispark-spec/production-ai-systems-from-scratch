@@ -33,6 +33,33 @@ Recommended model families for deep specialization:
 
 ---
 
+## Highly Recommended Complementary Resources
+
+These are **extremely effective** and pair perfectly with this production-systems focus:
+
+### 1. Sebastian Raschka – LLMs from Scratch
+- **Repo**: [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) (~100k+ stars)
+- **Book**: *Build a Large Language Model (From Scratch)*
+- **What it teaches**: Tokenization, embeddings, attention, GPT architecture, pretraining, finetuning — implemented yourself in pure PyTorch.
+- **Why it helps here**: Gives you deep intuition for the model internals and the exact computational work per token. Perfect foundation before (or in parallel with) Phase 0–1 of this roadmap. Also has a companion *Build a Reasoning Model (From Scratch)*.
+
+### 2. Ahmad Osman (@TheAhmadOsman) – Local AI + Full-Stack Project Roadmap
+- **Key thread / article** (May 2026): [Project-based roadmap – build the stack yourself](https://x.com/TheAhmadOsman/status/2058745340895870985)
+- **Local AI series (Zero to Hero)**:
+  - Part 1: GPU Memory Math for LLMs (2026 Edition)
+  - Part 2: Memory Bandwidth for Local AI Hardware
+  - Part 3: Inference Engines for LLMs & Local AI Hardware (vLLM, SGLang, etc.)
+  - Part 4: LLMs 101 – How Models Think One Token at a Time
+- **What it teaches**: Hardware math → inference engines → full project sequence (tokenizer → attention → KV cache → MoE → quantization → serving → RAG → agents → evaluation → safety) with the discipline of *build → plot → break → explain*.
+- **Why it helps here**: Directly reinforces the production inference, serving, measurement, and systems mindset of this repo. Especially strong on local/self-hosted realities, engine choice (vLLM vs SGLang vs others), and turning fundamentals into working, measurable systems.
+
+**How to combine them**
+- Use Raschka for model-from-scratch depth.
+- Use Ahmad’s series for hardware + inference-engine intuition and the broader project sequence.
+- Use **this repo** as the living production system you own end-to-end (serving → product → evaluation → scale → industry constraints), with a public journal that turns the learning into job-ready proof.
+
+---
+
 ## Repository Structure
 
 ```
